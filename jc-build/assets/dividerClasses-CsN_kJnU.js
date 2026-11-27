@@ -1,0 +1,1 @@
+import{ad as i,ae as t}from"./index-MApVCvFU.js";function a(e){return i("MuiDivider",e)}const l=t("MuiDivider",["root","absolute","fullWidth","inset","middle","flexItem","vertical","withChildren","textAlignRight","textAlignLeft","wrapper","wrapperVertical"]);export{l as d,a as g};

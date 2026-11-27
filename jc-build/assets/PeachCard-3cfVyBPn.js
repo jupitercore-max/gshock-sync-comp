@@ -1,0 +1,1 @@
+import{au as e}from"./index-MApVCvFU.js";import{C as s,d as i}from"./peachCardStyles-ky2hspbt.js";const m=({children:a,sx:r,padded:o=!0,...t})=>e.jsx(s,{elevation:0,sx:[i,o?{p:3}:void 0,...Array.isArray(r)?r:r?[r]:[]],...t,children:a});export{m as P};
